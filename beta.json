@@ -1,15 +1,15 @@
 {
-  "version": "0.12.0-beta.1",
+  "version": "0.12.0-beta.2",
   "notes": "Spalten benennen und farbig hervorheben, Auswertung mit Eingabe in Fehlern, eigener Standard-Schlüssel für Test/HA.",
-  "pub_date": "2026-12-22T11:24:23.587Z",
+  "pub_date": "2026-12-22T13:59:46.360Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV1V3bUxWZnVUenNrSVdyTG55TEhSbE1TeFlWWnJyY3E3eFVuVXBkOGpPdmJRY0xWYzk1bWM2VWQvMHZjeVVpRFhNZVE5elc0eXFSS1lSL1kyeStJZ1VRWXc3Q1VGMGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM4MjA5CWZpbGU6Tm90ZW5iZXJlY2hudW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEyLjAtYmV0YS4xCmVJWkZidWViUkJaMTNLWDFoZTBhTlVXaHdzM2xuejZrL21sanF6WExFR1hFS1hKQlVyZk53UmVTeVVwQTZyTGd3MUpWL29pWnkwVDRQazBibVU3WkNBPT0K",
-      "url": "https://api.github.com/repos/3xayer/notenberechnung-releases/releases/assets/921223056"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV1V3bUxWZnVUenMwVnVwcnRZR1dUN3hDd2lpYWt0enMwVHZOZ0kyR1I3ejFlQjhxWVVYWlovNjR1NTJacVRacFlQM2NZb29URnJheE1HRUZuSDVVVmtyemp2dG9YQkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3MjE2CWZpbGU6Tm90ZW5iZXJlY2hudW5nLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEyLjAtYmV0YS4yCjIySHlRQkRwRUNkaDkvT1pwVjFZYTl5MzYvajlVUEJlMjVwcTA1UFBnU1kxdThUNHFNZVlMYVp2aUFpSmxYdlF1UkFaN1ZPNklIQlN3eExCYVVKb0NBPT0K",
+      "url": "https://api.github.com/repos/3xayer/notenberechnung-releases/releases/assets/921933304"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV1V3bUxWZnVUenVwSmhibmMxMzRmQkJHR0t4bHdveGQycDMwcTZtMlhiOTlMa1ZFZXJQeVRva0c2dlBjbXNGTWxXNngwbVd2eXAxdE43N0lFdEFxSFlBOE05cWo2VncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM4NTg1CWZpbGU6Tm90ZW5iZXJlY2hudW5nXzAuMTIuMC1iZXRhLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMC1iZXRhLjEKZHZaK0J1TWRTd1Nxbkd6eCtwTFRYY2pIQUhkQXBjVTRKMmJVUU5zSHV2aDJPcmRvcHkrQVpzUmdMV1lnb2doMjk5eit0eHIzMUJjTDlMMERmUng1Qnc9PQo=",
-      "url": "https://api.github.com/repos/3xayer/notenberechnung-releases/releases/assets/921223053"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUV1V3bUxWZnVUem1vbTZSU0R6MTg5QUNQVFA2bUI1SUhVVDk4WDVKRHVwSlo5dzlXSnRZVlhXUnVsN0l6U0FBR2ZSMFhBZ05adjNMVUlzSFMzdGE1eGFFMkdnMUlGM0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQ3ODg5CWZpbGU6Tm90ZW5iZXJlY2hudW5nXzAuMTIuMC1iZXRhLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTIuMC1iZXRhLjIKWDhXYi9WQzJ0b21XUEdXOTFFSlFJY1JiQ2tZeHA5bUFXNXVIblFSa0F0aUVZdS9qelhxZ2QrZ3h1ZUtDSy9OcXNVaE0xVXp1TFdyNm5LcXpjK25VRFE9PQo=",
+      "url": "https://api.github.com/repos/3xayer/notenberechnung-releases/releases/assets/921933303"
     }
   }
 }
